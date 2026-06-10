@@ -4,7 +4,7 @@ import { ApolloClient, ApolloProvider, InMemoryCache, HttpLink } from "@apollo/c
 
 const client = new ApolloClient({
   link: new HttpLink({
-    uri: "http://localhost:4000/graphql",
+    uri: "https://dashboard-2rl0.onrender.com/graphql",
   }),
   cache: new InMemoryCache(),
 });
