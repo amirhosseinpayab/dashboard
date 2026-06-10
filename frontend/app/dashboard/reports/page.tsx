@@ -38,7 +38,7 @@ export default function ReportsPage() {
         </Card>
       </div>
 
-      <div className="flex-cols md:flex gap-4">
+      <div className="flex flex-col md:flex-row gap-4">
         <Card className="flex-1">
           <CardHeader>
             <CardTitle>پرفروش‌ترین محصولات</CardTitle>
