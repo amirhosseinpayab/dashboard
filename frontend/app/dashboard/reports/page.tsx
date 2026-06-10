@@ -9,7 +9,7 @@ export default function ReportsPage() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         <Card>
           <CardHeader>
-            <CardTitle>درآمد ماهانه</CardTitle>
+            <CardTitle className="text-muted-foreground">درآمد ماهانه</CardTitle>
           </CardHeader>
 
           <CardContent>
@@ -19,7 +19,7 @@ export default function ReportsPage() {
 
         <Card>
           <CardHeader>
-            <CardTitle>سفارشات</CardTitle>
+            <CardTitle className="text-muted-foreground">سفارشات</CardTitle>
           </CardHeader>
 
           <CardContent>
@@ -29,7 +29,7 @@ export default function ReportsPage() {
 
         <Card>
           <CardHeader>
-            <CardTitle>رشد فروش</CardTitle>
+            <CardTitle className="text-muted-foreground">رشد فروش</CardTitle>
           </CardHeader>
 
           <CardContent>
